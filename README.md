@@ -1,5 +1,7 @@
 # x927
 
+![A power strip with fourteen different sockets, and one new plug that fits none of them](https://raw.githubusercontent.com/ai-ecoverse/x927/main/docs/hero.webp)
+
 > *"Situation: there are 14 competing standards."*
 > *"14?! Ridiculous! We need to develop one universal standard that covers everyone's use cases."*
 > *"Soon: Situation: there are 15 competing standards."*
